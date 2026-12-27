@@ -661,7 +661,7 @@ def common_prefix(a, b, digits=None):
 # Press counts and expressions as PUBLISHED (not counted from a tree built here).
 PAPER = """e|3|T10|eml(1, 1)
 gamma|3|FYP|Z(1, 1)
-pi|97|T10|sqrt(-(ln(-1))**2)
+pi|73|FYP|Z(1, 1/4) - Z(1, 3/4)
 zeta(3)|47|FYP|Z(3, 1) + 1/2
 Catalan|173|FYP|(Z(2, 1/4) - Z(2, 3/4))/16"""
 _SRC = {"T10": "Odrzywolek Table 10", "FYP": "FYP Table 6.2"}
